@@ -1,4 +1,4 @@
-from Flask import flask
+import Flask
 import os
 
 app = Flask(__name__)
